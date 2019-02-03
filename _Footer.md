@@ -4,5 +4,6 @@
 [[权限 | Permissions]] | 
 [[变量 | Placeholders]] | 
 [[扩展 | Extensions]] | 
-[[升级 | Updating-From-v2]] | 
+[[升级 | Updating-From-v2]]
+
 _认为我的翻译帮到了你, 就MCBBS上给我评分吧! 如果你觉得这个插件很好, 就去Spigot给作者一个五星Rating吧!_
